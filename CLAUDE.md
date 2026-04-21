@@ -14,8 +14,10 @@ alr build                         # Build library
 cd cli && alr build               # Build CLI REPL
 ```
 
-**Without Alire (requires BBS-Ada cloned as sibling):**
+**Without Alire (requires BBS-Ada cloned as a sibling directory, i.e. `../BBS-Ada`):**
 ```bash
+git clone https://github.com/BrentSeidel/BBS-Ada.git ../BBS-Ada
+mkdir -p obj lib cli/obj
 gprbuild -P bbs_lisp_noalr.gpr           # Build library
 gprbuild -P cli/lispcli_noalr.gpr        # Build CLI
 ```
